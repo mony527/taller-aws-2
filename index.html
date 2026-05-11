@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currículum – Taller AWS</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Iconos FontAwesome -->
+    <script
+      src="https://kit.fontawesome.com/a2e0e6ad65.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- Menú fijo -->
+    <nav class="navbar">
+      <a href="#about">Sobre mí</a>
+      <a href="#experience">Experiencia</a>
+      <a href="#skills">Habilidades</a>
+      <a href="#projects">Proyectos</a>
+      <a href="#contact">Contacto</a>
+      <!-- Botón modo oscuro -->
+      <button id="darkToggle" class="dark-btn">
+        <i class="fas fa-moon"></i>
+      </button>
+    </nav>
+
+    <header class="hero fade-in">
+      <h1>CV Taller AWS</h1>
+      <h2>Cloud Engineer | AWS Practitioner</h2>
+
+      <nav class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Email</a>
+      </nav>
+
+      <a href="#" class="download-btn" download>
+        <i class="fas fa-file-download"></i> Descargar CV
+      </a>
+    </header>
+
+    <section id="about" class="section fade-in">
+      <h3>Sobre mí</h3>
+      <p>
+        Soy una profesional enfocada en soluciones cloud con AWS, apasionada por
+        la automatización, la arquitectura escalable y las buenas prácticas de
+        seguridad en la nube.
+      </p>
+    </section>
+
+    <!-- Timeline animada -->
+    <section id="experience" class="section fade-in">
+      <h3>Experiencia</h3>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>Cloud Engineer – TechNova Cloud</h4>
+            <span class="date">2022 – Actualidad</span>
+            <p>
+              Implementación de arquitecturas serverless con AWS Lambda,
+              despliegues con CloudFormation y optimización de costos en
+              servicios como EC2, S3 y RDS.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h4>DevOps Assistant – Creativa Studio</h4>
+            <span class="date">2020 – 2022</span>
+            <p>
+              Automatización de pipelines CI/CD con AWS CodePipeline y
+              monitorización de aplicaciones mediante CloudWatch y AWS X-Ray.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gráfico de habilidades -->
+    <section id="skills" class="section fade-in">
+      <h3>Habilidades</h3>
+
+      <div class="skill-bar">
+        <p>AWS (EC2, S3, Lambda, IAM)</p>
+        <div class="bar"><span style="width: 95%"></span></div>
+      </div>
+
+      <div class="skill-bar">
+        <p>Infraestructura como Código (CloudFormation / Terraform)</p>
+        <div class="bar"><span style="width: 90%"></span></div>
+      </div>
+
+      <div class="skill-bar">
+        <p>DevOps (CI/CD, CodePipeline, Docker)</p>
+        <div class="bar"><span style="width: 85%"></span></div>
+      </div>
+
+      <div class="skill-bar">
+        <p>Monitoreo y Observabilidad (CloudWatch)</p>
+        <div class="bar"><span style="width: 80%"></span></div>
+      </div>
+    </section>
+
+    <!-- Tarjetas con hover -->
+    <section id="projects" class="section fade-in">
+      <h3>Proyectos</h3>
+
+      <div class="cards">
+        <div class="card">
+          <h4>Arquitectura Serverless</h4>
+          <p>
+            Implementación de una API sin servidores usando API Gateway, Lambda
+            y DynamoDB, con despliegue automatizado.
+          </p>
+          <a href="#">Ver proyecto</a>
+        </div>
+
+        <div class="card">
+          <h4>Pipeline CI/CD en AWS</h4>
+          <p>
+            Creación de un pipeline completo con CodeCommit, CodeBuild y
+            CodeDeploy para una aplicación contenedorizada.
+          </p>
+          <a href="#">Ver proyecto</a>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <p>© 2026 Taller AWS</p>
+    </footer>
+
+    <script>
+      // Modo oscuro
+      const toggle = document.getElementById("darkToggle");
+      toggle.onclick = () => document.body.classList.toggle("dark");
+    </script>
+  </body>
+</html>
